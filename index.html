@@ -436,45 +436,17 @@
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Wednesday",
-            "opens": "11:00",
-            "closes": "15:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Wednesday",
-            "opens": "17:00",
-            "closes": "20:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Thursday",
-            "opens": "11:00",
-            "closes": "15:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Thursday",
-            "opens": "17:00",
-            "closes": "20:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Friday",
-            "opens": "11:00",
-            "closes": "15:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Friday",
-            "opens": "17:00",
-            "closes": "20:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "https://schema.org/Saturday",
-            "opens": "11:00",
-            "closes": "20:00"
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday",
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "00:00"
           }
         ],
         "sameAs": [
@@ -547,6 +519,13 @@
   </header>
 
   <main class="flex flex-col py-12 gap-6 items-center justify-center">
+    <div class="container max-w-xl px-6">
+      <div id="notification" class="text-center border border-l-12 border-r-12 bg-yellow-400/6 p-2 border-yellow-400">
+        <p class="text-xl" style="font-weight: 500" data-i18n="notification-title">Vi har stängt alla dagar i veckan</p>
+        <p class="text-l" data-i18n="notification-description">God jul och gott nytt år!</p>
+      </div>
+    </div>
+
     <div class="container max-w-xl text-justify px-6">
       <span id="welcome-text" data-i18n="welcome" class="text-2xl italic">Välkommen till Woori, en restaurang med
         koreanska smaker. Namnet "Woori" betyder "vi" på koreanska, och här är alla en del av vår gemenskap. Njut av
@@ -841,30 +820,27 @@
       <div id="opening-hours" class="flex flex-col items-center text-center">
         <h2 class="text-3xl" data-i18n="opening-hours">Öppettider</h2>
         <div>
-          <span data-i18n="opening-hours.monday">Måndag</span>: <span data-i18n="opening-hours.monday.hours">-</span>
+          <span data-i18n="opening-hours.monday">Måndag</span>: <span data-i18n="opening-hours.monday.hours">Stängt</span>
         </div>
         <div>
           <span data-i18n="opening-hours.tuesday">Tisdag</span>: <span
-            data-i18n="opening-hours.tuesday.hours">-</span>
+            data-i18n="opening-hours.tuesday.hours">Stängt</span>
         </div>
         <div>
-          <span data-i18n="opening-hours.wednesday">Onsdag</span>: <span data-i18n="opening-hours.wednesday.hours">11-15
-            & 17-20</span>
+          <span data-i18n="opening-hours.wednesday">Onsdag</span>: <span data-i18n="opening-hours.wednesday.hours">Stängt</span>
         </div>
         <div>
-          <span data-i18n="opening-hours.thursday">Torsdag</span>: <span data-i18n="opening-hours.thursday.hours">11-15
-            & 17-20</span>
+          <span data-i18n="opening-hours.thursday">Torsdag</span>: <span data-i18n="opening-hours.thursday.hours">Stängt</span>
         </div>
         <div>
-          <span data-i18n="opening-hours.friday">Fredag</span>: <span data-i18n="opening-hours.friday.hours">11-15 &
-            17-20</span>
+          <span data-i18n="opening-hours.friday">Fredag</span>: <span data-i18n="opening-hours.friday.hours">Stängt</span>
         </div>
         <div>
           <span data-i18n="opening-hours.saturday">Lördag</span>: <span
-            data-i18n="opening-hours.saturday.hours">11-20</span>
+            data-i18n="opening-hours.saturday.hours">Stängt</span>
         </div>
         <div>
-          <span data-i18n="opening-hours.sunday">Söndag</span>: <span data-i18n="opening-hours.sunday.hours">-</span>
+          <span data-i18n="opening-hours.sunday">Söndag</span>: <span data-i18n="opening-hours.sunday.hours">Stängt</span>
         </div>
       </div>
 

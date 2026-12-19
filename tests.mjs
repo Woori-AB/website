@@ -130,6 +130,17 @@ const identicalKeyPatterns = [
     /\.hours$/,
 ];
 
+// Opening hours may be the translated word for "closed" instead of a time.
+const closedWords = { sv: "Stängt", en: "Closed", ko: "휴무" };
+
+function normalizeValue(locale, key) {
+    const value = flat[locale][key];
+
+    return key.endsWith(".hours") && value === closedWords[locale]
+        ? "<closed>"
+        : value;
+}
+
 function assertIdenticalKey(key) {
     const expected = flat[reference][key];
 
@@ -143,7 +154,7 @@ function assertIdenticalKey(key) {
     for (const locale of localeNames) {
         if (locale === reference) continue;
 
-        if (flat[locale][key] !== expected) {
+        if (normalizeValue(locale, key) !== normalizeValue(reference, key)) {
             errors.push(
                 `'${key}' differs between ${reference}.json and ${locale}.json\n` +
                 `  ${reference}: "${expected}"\n` +
